@@ -1,0 +1,17 @@
+SAHI CONFIGURATION: conf045_nms
+Confidence: 0.45
+Post-processing: NMS
+Postprocess metric: IOU
+Postprocess threshold: 0.5
+Images: 65
+Ground truth: 947
+Predictions: 799
+TP: 488
+FP: 311
+Missed: 459
+Precision: 0.6108
+Recall: 0.5153
+F1 score: 0.5590
+Small GT: 353
+Small TP: 115
+Small recall: 0.3258

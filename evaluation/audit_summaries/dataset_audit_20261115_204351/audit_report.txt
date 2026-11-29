@@ -1,0 +1,154 @@
+======================================================================
+PER-SET SUMMARY
+======================================================================
+
+[pdd_train]
+  images                  : 703
+  boxes                   : 2119  (mean 3.01/img, median 2, max 24)
+  class counts            : {0: 2119}
+  missing label files     : 0
+  empty label files (bg)  : 1
+  label issues            : 0
+  most common image sizes : {'640x640': 28, '1200x800': 22, '612x612': 20, '1080x1080': 18, '1200x675': 16, '1080x720': 14, '1200x900': 11, '1024x683': 11, '1080x718': 10, '1024x576': 9}
+  box sqrt(area) original : {'p05': 31.070867000379558, 'p25': 62.10448957662493, 'p50': 112.04893943284104, 'p75': 202.80273027580705, 'p95': 401.9204165621557}
+  box sqrt(area) @ 640    : {'p05': 24.777979904902605, 'p25': 51.66773179614873, 'p50': 87.5454878773938, 'p75': 142.3832181514428, 'p95': 270.25580273619886}
+  % area < 32x32 (orig)   : 5.7
+  % side < 8 px @ 640    : 0.0   (below the finest YOLO stride - hard to learn)
+  % side < 16 px @ 640   : 0.3
+
+[pdd_val]
+  images                  : 176
+  boxes                   : 459  (mean 2.61/img, median 2.0, max 16)
+  class counts            : {0: 459}
+  missing label files     : 0
+  empty label files (bg)  : 0
+  label issues            : 0
+  most common image sizes : {'612x612': 5, '640x640': 5, '1200x900': 5, '1200x800': 4, '1200x628': 4, '1080x720': 4, '1200x630': 3, '1200x600': 3, '1200x675': 3, '768x768': 2}
+  box sqrt(area) original : {'p05': 25.94784602911199, 'p25': 66.33506823309632, 'p50': 121.69202849817238, 'p75': 207.07494076927873, 'p95': 384.9674920920268}
+  box sqrt(area) @ 640    : {'p05': 25.60047994216607, 'p25': 55.60526357266697, 'p50': 96.534640489242, 'p75': 151.10134057992101, 'p95': 252.86766176480077}
+  % area < 32x32 (orig)   : 7.8
+  % side < 8 px @ 640    : 0.0   (below the finest YOLO stride - hard to learn)
+  % side < 16 px @ 640   : 1.1
+
+[external_test]
+  images                  : 65
+  boxes                   : 947  (mean 14.57/img, median 12, max 52)
+  class counts            : {0: 947}
+  missing label files     : 0
+  empty label files (bg)  : 0
+  label issues            : 0
+  most common image sizes : {'1080x1080': 9, '640x640': 7, '1080x810': 4, '612x612': 2, '1080x1082': 2, '1080x722': 2, '720x720': 2, '1024x768': 2, '640x564': 1, '1080x720': 1}
+  box sqrt(area) original : {'p05': 12.70802173085735, 'p25': 24.738684988231782, 'p50': 41.809217967050685, 'p75': 69.58082456370235, 'p95': 156.18057636488345}
+  box sqrt(area) @ 640    : {'p05': 11.635225961550137, 'p25': 22.22384615776769, 'p50': 35.87530589021296, 'p75': 58.49049933417446, 'p95': 123.73086842522177}
+  % area < 32x32 (orig)   : 37.3
+  % side < 8 px @ 640    : 0.6   (below the finest YOLO stride - hard to learn)
+  % side < 16 px @ 640   : 13.8
+
+[p70_70_percent_test]
+  images                  : 365
+  boxes                   : 2755  (mean 7.55/img, median 8, max 12)
+  class counts            : {0: 2755}
+  missing label files     : 0
+  empty label files (bg)  : 0
+  label issues            : 0
+  most common image sizes : {'1920x1080': 365}
+  box sqrt(area) original : {'p05': 55.950981850664085, 'p25': 94.22585818619919, 'p50': 134.52174129085307, 'p75': 188.34017613049602, 'p95': 266.8779822109907}
+  box sqrt(area) @ 640    : {'p05': 18.650327283554695, 'p25': 31.408619395399725, 'p50': 44.840580430284355, 'p75': 62.780058710165335, 'p95': 88.95932740366356}
+  % area < 32x32 (orig)   : 0.6
+  % side < 8 px @ 640    : 0.1   (below the finest YOLO stride - hard to learn)
+  % side < 16 px @ 640   : 2.5
+
+[p70_70_percent_train]
+  images                  : 1277
+  boxes                   : 9666  (mean 7.57/img, median 8, max 12)
+  class counts            : {0: 9666}
+  missing label files     : 0
+  empty label files (bg)  : 0
+  label issues            : 0
+  most common image sizes : {'1920x1080': 1277}
+  box sqrt(area) original : {'p05': 56.993692706350515, 'p25': 94.4762586719208, 'p50': 134.2307349288407, 'p75': 190.19996666644076, 'p95': 267.95741819842175}
+  box sqrt(area) @ 640    : {'p05': 18.997897568783504, 'p25': 31.4920862239736, 'p50': 44.74357830961356, 'p75': 63.39998888881358, 'p95': 89.31913939947393}
+  % area < 32x32 (orig)   : 0.4
+  % side < 8 px @ 640    : 0.0   (below the finest YOLO stride - hard to learn)
+  % side < 16 px @ 640   : 2.3
+
+[p70_70_percent_val]
+  images                  : 182
+  boxes                   : 1375  (mean 7.55/img, median 8.0, max 12)
+  class counts            : {0: 1375}
+  missing label files     : 0
+  empty label files (bg)  : 0
+  label issues            : 0
+  most common image sizes : {'1920x1080': 182}
+  box sqrt(area) original : {'p05': 57.09345084246011, 'p25': 94.72552831715878, 'p50': 135.73122632572358, 'p75': 190.8986181052162, 'p95': 266.30354563625275}
+  box sqrt(area) @ 640    : {'p05': 19.031150280820036, 'p25': 31.575176105719592, 'p50': 45.24374210857452, 'p75': 63.63287270173873, 'p95': 88.76784854541756}
+  % area < 32x32 (orig)   : 0.2
+  % side < 8 px @ 640    : 0.0   (below the finest YOLO stride - hard to learn)
+  % side < 16 px @ 640   : 2.1
+
+======================================================================
+EXACT DUPLICATE FILES (identical bytes), by set pair
+======================================================================
+  pdd_train              <-> pdd_train              1
+
+======================================================================
+NEAR-DUPLICATE IMAGES (dHash distance <= 6), by set pair
+======================================================================
+  p70_70_percent_train   <-> p70_70_percent_train   6697
+  p70_70_percent_test    <-> p70_70_percent_train   4164
+  p70_70_percent_train   <-> p70_70_percent_val     1980
+  p70_70_percent_test    <-> p70_70_percent_val     541
+  p70_70_percent_test    <-> p70_70_percent_test    432
+  p70_70_percent_val     <-> p70_70_percent_val     74
+  pdd_train              <-> pdd_train              23
+  pdd_train              <-> pdd_val                11
+  external_test          <-> pdd_train              1
+  external_test          <-> external_test          1
+
+======================================================================
+FILENAME HEURISTICS: same prefix, same/neighbouring frame number, different set (SUSPICIOUS, not proof)
+======================================================================
+  p70_70_percent_test    <-> p70_70_percent_train   777
+  p70_70_percent_train   <-> p70_70_percent_val     368
+  external_test          <-> pdd_train              206
+  pdd_train              <-> pdd_val                147
+  p70_70_percent_test    <-> p70_70_percent_val     23
+  external_test          <-> pdd_val                19
+
+======================================================================
+EXTERNAL TEST vs TRAINING DATA: nearest-image distance (dHash, 0 = identical, 64 = opposite)
+======================================================================
+  distance  0-2 : 1 of 65 test images
+  distance  3-6 : 0 of 65 test images
+  distance  7-12: 3 of 65 test images
+  distance 13-20: 60 of 65 test images
+  distance 21-64: 1 of 65 test images
+  (Small distances mean a test image has a very similar image in the training/70_percent data.)
+
+======================================================================
+CROPS OF THE SAME PARENT IMAGE (names like 05_01_0538_4)
+======================================================================
+  images with a '_N' crop suffix: 29   (in external_test: 3)
+   pdd_train     05_01_0538_2.png   parent=05_01_0538
+   external_test 7PartTiny\05_01_0538_4.png   parent=05_01_0538
+   external_test 81other\05_01_0538_1.png   parent=05_01_0538
+   external_test 81other\05_01_0538_5.png   parent=05_01_0538
+   pdd_train     870248079043158017_0.jpg   parent=870248079043158017
+   pdd_train     870248079043158017_2.jpg   parent=870248079043158017
+   pdd_val       870248079043158017_1.jpg   parent=870248079043158017
+   pdd_train     905792776796868608_0.jpg   parent=905792776796868608
+   pdd_train     905792776796868608_1.jpg   parent=905792776796868608
+   pdd_train     906919855475097600_2.jpg   parent=906919855475097600
+   pdd_val       906919855475097600_0.jpg   parent=906919855475097600
+   pdd_train     906927964083847168_1.jpg   parent=906927964083847168
+   pdd_val       906927964083847168_0.jpg   parent=906927964083847168
+   pdd_train     910525286009102336_0.jpg   parent=910525286009102336
+   pdd_train     910525286009102336_1.jpg   parent=910525286009102336
+
+Files written:
+  C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\dataset_audit_20261115_204351\config.json
+  C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\dataset_audit_20261115_204351\per_image.csv
+  C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\dataset_audit_20261115_204351\label_issues.csv
+  C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\dataset_audit_20261115_204351\duplicate_and_leakage_pairs.csv
+  C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\dataset_audit_20261115_204351\set_summaries.json
+  C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\dataset_audit_20261115_204351\audit_report.txt

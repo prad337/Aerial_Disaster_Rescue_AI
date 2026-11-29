@@ -1,0 +1,44 @@
+{
+    "experiment": "c2a_hard_negative_v2_20261125_014004",
+    "original_model": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\training\\c2a_experiments\\v3_c2a_finetune_960-9\\weights\\best.pt",
+    "fine_tuned_model": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\training\\hard_negative_experiments\\c2a_hard_negative_v2_20261125_014004\\weights\\best.pt",
+    "dataset": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\datasets\\c2a_hard_negative_yolo\\c2a_hard_negative.yaml",
+    "epochs": 5,
+    "image_size": 960,
+    "batch_size": 2,
+    "learning_rate": 1e-05,
+    "baseline": {
+        "precision": 0.8205233642977298,
+        "recall": 0.7095054774470495,
+        "mAP50": 0.7593086563502724,
+        "mAP50_95": 0.4769109365255219
+    },
+    "fine_tuned": {
+        "precision": 0.8181410070100558,
+        "recall": 0.7089000734855733,
+        "mAP50": 0.756455316903081,
+        "mAP50_95": 0.4750714829346088
+    },
+    "comparison": {
+        "precision": {
+            "before": 0.8205233642977298,
+            "after": 0.8181410070100558,
+            "difference": -0.0023823572876739973
+        },
+        "recall": {
+            "before": 0.7095054774470495,
+            "after": 0.7089000734855733,
+            "difference": -0.0006054039614762363
+        },
+        "mAP50": {
+            "before": 0.7593086563502724,
+            "after": 0.756455316903081,
+            "difference": -0.002853339447191461
+        },
+        "mAP50_95": {
+            "before": 0.4769109365255219,
+            "after": 0.4750714829346088,
+            "difference": -0.0018394535909130871
+        }
+    }
+}

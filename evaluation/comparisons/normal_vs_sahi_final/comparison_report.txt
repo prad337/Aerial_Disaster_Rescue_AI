@@ -1,0 +1,27 @@
+NORMAL YOLO VS SAHI — CONTROLLED EVALUATION
+==============================================================
+Annotated images: 65
+Ground-truth person boxes: 947
+Detection matching IoU: 0.5
+
+Normal YOLO 1280 / conf 0.25 / NMS 0.50
+TP=500 FP=167 FN=447
+Precision=0.7496
+Recall=0.5280
+F1=0.6196
+Small-object recall=0.3683 (130/353)
+
+SAHI 256 slices / 25% overlap / tile 640 / conf 0.25 / NMS 0.50
+TP=594 FP=691 FN=353
+Precision=0.4623
+Recall=0.6272
+F1=0.5323
+Small-object recall=0.4731 (167/353)
+
+Notes:
+- Same checkpoint and same 65 annotated images.
+- Normal YOLO uses imgsz 1280.
+- SAHI uses 256x256 slices, 25% overlap, tile imgsz 640.
+- Both use confidence 0.25 and nominal NMS/postprocess IoU 0.50.
+- This test set was used for threshold selection; this is not an
+  untouched final benchmark.

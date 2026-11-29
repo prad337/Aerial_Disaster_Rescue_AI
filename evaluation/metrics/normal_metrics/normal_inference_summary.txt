@@ -1,0 +1,14 @@
+NORMAL INFERENCE EVALUATION
+========================================
+Images evaluated: 65
+Ground truth: 947
+Predictions: 537
+True positives: 435
+False positives: 102
+Missed persons: 512
+Precision: 0.8101
+Recall: 0.4593
+F1 Score: 0.5863
+Small GT objects: 353
+Small true positives: 76
+Small-object recall: 0.2153

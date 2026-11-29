@@ -1,0 +1,16 @@
+{
+    "model": "generic_yolo11n",
+    "images": 65,
+    "ground_truth": 947,
+    "predictions": 409,
+    "true_positives": 370,
+    "false_positives": 39,
+    "missed": 577,
+    "precision": 0.9046454767726161,
+    "recall": 0.3907074973600845,
+    "F1": 0.5457227138643068,
+    "AP50_101_point": 0.3856989149699199,
+    "small_GT": 353,
+    "small_TP": 70,
+    "small_recall": 0.19830028328611898
+}

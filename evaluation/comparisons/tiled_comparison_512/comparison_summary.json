@@ -1,0 +1,39 @@
+{
+  "normal": {
+    "images_evaluated": 365,
+    "ground_truth_objects": 2755,
+    "true_positives": 2643,
+    "false_positives": 91,
+    "predictions": 2734,
+    "precision": 0.9667154352596927,
+    "recall": 0.9593466424682395,
+    "small_objects": 1523,
+    "small_true_positives": 1435,
+    "small_object_recall": 0.9422193040052528
+  },
+  "tiled": {
+    "images_evaluated": 365,
+    "ground_truth_objects": 2755,
+    "true_positives": 2007,
+    "false_positives": 3569,
+    "predictions": 5576,
+    "precision": 0.35993543758967,
+    "recall": 0.7284936479128856,
+    "small_objects": 1523,
+    "small_true_positives": 1374,
+    "small_object_recall": 0.902166776099803
+  },
+  "settings": {
+    "confidence_threshold": 0.25,
+    "matching_iou_threshold": 0.5,
+    "nms_iou_threshold": 0.45,
+    "max_detections_per_image": 300,
+    "tile_size": 512,
+    "tile_overlap": 0.25,
+    "note": "Recall/precision comparison; this is not mAP. Both methods use the same confidence threshold, NMS IoU and final per-image detection cap."
+  },
+  "improvement_percentage_points": {
+    "overall_recall": -23.08529945553539,
+    "small_object_recall": -4.0052527905449775
+  }
+}

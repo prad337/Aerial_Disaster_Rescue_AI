@@ -1,0 +1,26 @@
+{
+  "normal": {
+    "images_evaluated": 365,
+    "ground_truth_objects": 2755,
+    "true_positives": 2658,
+    "false_positives": 191,
+    "recall": 0.9647912885662432,
+    "small_objects": 1523,
+    "small_true_positives": 1441,
+    "small_object_recall": 0.9461588969139856
+  },
+  "tiled": {
+    "images_evaluated": 365,
+    "ground_truth_objects": 2755,
+    "true_positives": 2337,
+    "false_positives": 2451,
+    "recall": 0.8482758620689655,
+    "small_objects": 1523,
+    "small_true_positives": 1422,
+    "small_object_recall": 0.9336835193696651
+  },
+  "improvement_percentage_points": {
+    "overall_recall": -11.651542649727764,
+    "small_object_recall": -1.2475377544320487
+  }
+}

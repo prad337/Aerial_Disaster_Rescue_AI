@@ -1,0 +1,314 @@
+{
+  "split_statistics": {
+    "train": {
+      "images": 708,
+      "label_files_found": 708,
+      "missing_labels": 0,
+      "empty_labels(background)": 1,
+      "persons(valid boxes)": 2082,
+      "boxes_per_image": {
+        "mean": 2.94,
+        "median": 2.0,
+        "max": 24
+      },
+      "label_layout_rules": {
+        "images->labels": 708
+      },
+      "formats": {
+        "PNG/.png": 62,
+        "JPEG/.png": 245,
+        "JPEG/.jpg": 401
+      },
+      "top_dimensions": {
+        "640x640": 33,
+        "612x612": 25,
+        "1080x1080": 19,
+        "1080x720": 18,
+        "1200x800": 18,
+        "1200x675": 15
+      },
+      "class_ids": {
+        "0": 2082
+      },
+      "box_sqrt_area_px": {
+        "p05": 28.74,
+        "p25": 59.94,
+        "p50": 102.56,
+        "p75": 183.91,
+        "p95": 366.36
+      },
+      "size_classes": {
+        "small": 147,
+        "medium": 840,
+        "large": 1095
+      },
+      "size_class_pct": {
+        "small": 7.1,
+        "medium": 40.3,
+        "large": 52.6
+      },
+      "tiny_lt_16px_pct": 0.7,
+      "issues": {},
+      "unusual": {
+        "images_with_>100_boxes": 0,
+        "boxes_covering_>25pct_of_image": 86,
+        "boxes_extreme_aspect(h/w>8 or <0.125)": 1,
+        "most_common_box_size_share_pct": 0.1
+      },
+      "extension_format_mismatch": 245
+    },
+    "validate": {
+      "images": 171,
+      "label_files_found": 171,
+      "missing_labels": 0,
+      "empty_labels(background)": 0,
+      "persons(valid boxes)": 496,
+      "boxes_per_image": {
+        "mean": 2.9,
+        "median": 2,
+        "max": 11
+      },
+      "label_layout_rules": {
+        "images->labels": 171
+      },
+      "formats": {
+        "JPEG/.jpg": 140,
+        "PNG/.jpg": 31
+      },
+      "top_dimensions": {
+        "1200x800": 8,
+        "1024x683": 5,
+        "1024x576": 5,
+        "1200x675": 4,
+        "1050x549": 3,
+        "1200x900": 3
+      },
+      "class_ids": {
+        "0": 496
+      },
+      "box_sqrt_area_px": {
+        "p05": 40.64,
+        "p25": 91.57,
+        "p50": 170.0,
+        "p75": 264.34,
+        "p95": 491.49
+      },
+      "size_classes": {
+        "small": 9,
+        "medium": 123,
+        "large": 364
+      },
+      "size_class_pct": {
+        "small": 1.8,
+        "medium": 24.8,
+        "large": 73.4
+      },
+      "tiny_lt_16px_pct": 0.0,
+      "issues": {},
+      "unusual": {
+        "images_with_>100_boxes": 0,
+        "boxes_covering_>25pct_of_image": 36,
+        "boxes_extreme_aspect(h/w>8 or <0.125)": 0,
+        "most_common_box_size_share_pct": 0.4
+      },
+      "extension_format_mismatch": 31
+    },
+    "test": {
+      "images": 112,
+      "label_files_found": 65,
+      "missing_labels": 47,
+      "empty_labels(background)": 0,
+      "persons(valid boxes)": 947,
+      "boxes_per_image": {
+        "mean": 8.46,
+        "median": 3.0,
+        "max": 52
+      },
+      "label_layout_rules": {
+        "same_folder": 65,
+        "missing": 47
+      },
+      "formats": {
+        "PNG/.png": 19,
+        "JPEG/.png": 93
+      },
+      "top_dimensions": {
+        "1080x1080": 15,
+        "640x640": 12,
+        "612x612": 5,
+        "1080x810": 4,
+        "640x360": 2,
+        "1024x768": 2
+      },
+      "class_ids": {
+        "0": 947
+      },
+      "box_sqrt_area_px": {
+        "p05": 12.71,
+        "p25": 24.74,
+        "p50": 41.81,
+        "p75": 69.58,
+        "p95": 156.18
+      },
+      "size_classes": {
+        "small": 353,
+        "medium": 445,
+        "large": 149
+      },
+      "size_class_pct": {
+        "small": 37.3,
+        "medium": 47.0,
+        "large": 15.7
+      },
+      "tiny_lt_16px_pct": 9.3,
+      "issues": {
+        "missing_label_file": 47,
+        "near_duplicate_boxes_iou>0.9": 1
+      },
+      "unusual": {
+        "images_with_>100_boxes": 0,
+        "boxes_covering_>25pct_of_image": 1,
+        "boxes_extreme_aspect(h/w>8 or <0.125)": 1,
+        "most_common_box_size_share_pct": 0.3
+      },
+      "extension_format_mismatch": 93
+    }
+  },
+  "exposure_by_split_pair": {
+    "train<->validate": {
+      "CONFIRMED_EXACT_DUPLICATE": {
+        "pairs": 0,
+        "unique_a": 0,
+        "unique_b": 0
+      },
+      "STRONG_SCENE_OVERLAP": {
+        "pairs": 26,
+        "unique_a": 18,
+        "unique_b": 17
+      },
+      "SIMILARITY_CANDIDATE": {
+        "pairs": 290,
+        "unique_a": 160,
+        "unique_b": 72
+      },
+      "FILENAME_FRAME_SUSPICION": {
+        "pairs": 0,
+        "unique_a": 0,
+        "unique_b": 0
+      }
+    },
+    "train<->test": {
+      "CONFIRMED_EXACT_DUPLICATE": {
+        "pairs": 0,
+        "unique_a": 0,
+        "unique_b": 0
+      },
+      "STRONG_SCENE_OVERLAP": {
+        "pairs": 4,
+        "unique_a": 3,
+        "unique_b": 3
+      },
+      "SIMILARITY_CANDIDATE": {
+        "pairs": 274,
+        "unique_a": 162,
+        "unique_b": 57
+      },
+      "FILENAME_FRAME_SUSPICION": {
+        "pairs": 382,
+        "unique_a": 198,
+        "unique_b": 104
+      }
+    },
+    "validate<->test": {
+      "CONFIRMED_EXACT_DUPLICATE": {
+        "pairs": 0,
+        "unique_a": 0,
+        "unique_b": 0
+      },
+      "STRONG_SCENE_OVERLAP": {
+        "pairs": 0,
+        "unique_a": 0,
+        "unique_b": 0
+      },
+      "SIMILARITY_CANDIDATE": {
+        "pairs": 31,
+        "unique_a": 24,
+        "unique_b": 23
+      },
+      "FILENAME_FRAME_SUSPICION": {
+        "pairs": 0,
+        "unique_a": 0,
+        "unique_b": 0
+      }
+    }
+  },
+  "verdicts": {
+    "train": {
+      "images": 708,
+      "verified_overlap_images(tier<=2)": 21,
+      "verified_pct": 3.0,
+      "candidate_images(tier<=3)": 246,
+      "any_flag_images(tier<=4)": 373,
+      "status": "CONFIRMED OVERLAP (tier 1-2 evidence)",
+      "verified_by_other_split": {
+        "validate": 18,
+        "test": 3
+      }
+    },
+    "validate": {
+      "images": 171,
+      "verified_overlap_images(tier<=2)": 17,
+      "verified_pct": 9.9,
+      "candidate_images(tier<=3)": 84,
+      "any_flag_images(tier<=4)": 84,
+      "status": "CONFIRMED OVERLAP (tier 1-2 evidence)",
+      "verified_by_other_split": {
+        "train": 17,
+        "test": 0
+      }
+    },
+    "test": {
+      "images": 112,
+      "verified_overlap_images(tier<=2)": 3,
+      "verified_pct": 2.7,
+      "candidate_images(tier<=3)": 61,
+      "any_flag_images(tier<=4)": 109,
+      "status": "CONFIRMED OVERLAP (tier 1-2 evidence)",
+      "verified_by_other_split": {
+        "train": 3,
+        "validate": 0
+      }
+    }
+  },
+  "reference_path_checks": [
+    [
+      "70_percent",
+      "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\dataset\\70_percent",
+      true,
+      "3 image folder(s)"
+    ],
+    [
+      "pdd_yolo reference",
+      "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo",
+      true,
+      "2/2 expected image folders found"
+    ],
+    [
+      "external_eval reference",
+      "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\external_eval\\images",
+      true,
+      "found"
+    ],
+    [
+      "155real survivor auxiliary source",
+      "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\Post-Disaster-Dataset-main\\155real survivor",
+      true,
+      "found; reference only, not an official split"
+    ]
+  ],
+  "unverified_candidate_pairs_due_to_budget": 0,
+  "geometry_errors": 0,
+  "control_false_positives": "0/9",
+  "dataset_unchanged": true,
+  "unreadable_images": []
+}

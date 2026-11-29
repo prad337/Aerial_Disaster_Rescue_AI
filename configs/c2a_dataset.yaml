@@ -1,0 +1,11 @@
+# C2A Dataset Configuration (Example / Template)
+# Update 'path' to point to your local C2A dataset directory, or set C2A_DATASET_DIR.
+# Dataset images and labels are NOT included in this repository.
+
+path: ./data/C2A_Dataset/new_dataset3
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: person

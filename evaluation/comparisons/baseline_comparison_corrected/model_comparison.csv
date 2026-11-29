@@ -1,0 +1,3 @@
+model,images,ground_truth,predictions_at_0.25,true_positives,false_positives,missed,precision_at_0.25,recall_at_0.25,F1_at_0.25,AP50_101_point,small_GT,small_TP_at_0.25,small_recall_at_0.25,AP_inference_confidence,fixed_metric_confidence,prediction_NMS_IoU,matching_IoU,image_size,small_object_area_threshold
+generic_yolo11n,65,947,409,370,39,577,0.9046454767726161,0.3907074973600845,0.5457227138643068,0.6585581121687326,353,70,0.19830028328611898,0.001,0.25,0.5,0.5,640,1024
+fine_tuned_yolo11n,65,947,537,435,102,512,0.8100558659217877,0.4593453009503696,0.5862533692722373,0.5699742512146592,353,76,0.21529745042492918,0.001,0.25,0.5,0.5,640,1024

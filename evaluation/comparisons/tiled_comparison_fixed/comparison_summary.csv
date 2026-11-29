@@ -1,0 +1,3 @@
+Method,Images,Ground truth,True positives,False positives,Predictions,Precision,Recall,Small objects,Small true positives,Small-object recall
+normal,365,2755,2643,91,2734,0.9667154352596927,0.9593466424682395,1523,1435,0.9422193040052528
+tiled,365,2755,2302,2298,4600,0.5004347826086957,0.8355716878402903,1523,1417,0.9304005252790545

@@ -1,0 +1,116 @@
+============================================================================
+PHASE 3 PRE-FLIGHT — READ ONLY; NO TRAINING OR WEIGHT UPDATES
+============================================================================
+Project: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI
+Output : C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\phase3_preflight_20261117_130459
+
+1. ENVIRONMENT
+Python 3.11.9 | Windows-10-10.0.26200-SP0
+PyTorch 2.11.0+cu128 | CUDA available=True
+GPU NVIDIA GeForce RTX 4050 Laptop GPU | total=6140 MiB | free at start=5072 MiB
+  [PASS] CUDA device 0 available
+Ultralytics 8.4.175
+  [PASS] Ultralytics version — 8.4.175
+
+2. BASELINE CHECKPOINT
+Checkpoint: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\training\disaster_rescue_v2-4\weights\best.pt
+Size: 5,498,138 bytes
+SHA-256: f97d20a1b20173a52c4e8b20dddad7f07dd9e3270caffa32e5c66e3206d3cf3d
+  [PASS] baseline best.pt exists; SHA-256 recorded
+Checkpoint epoch=-1 | best_fitness=None | classes=1 | names={0: 'person'}
+Original training args: imgsz=640, batch=4, epochs=50, optimizer=AdamW
+  [PASS] checkpoint is a single-class person detector — {0: 'person'}
+  [PASS] checkpoint optimizer state — No optimizer state; fine-tuning will initialise a fresh optimizer.
+
+3. NEW RUN DIRECTORY
+  [PASS] new experiment directory does not already exist — C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\training\disaster_rescue_v3_finetune_960
+
+4. DATASET YAML
+YAML: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\verified_only.yaml
+Contents: {'path': 'C:/Users/PRADEEP/Documents/Aerial_Disaster_Rescue_AI/pdd_yolo', 'train': 'C:/Users/PRADEEP/Documents/Aerial_Disaster_Rescue_AI/verified_only_train.txt', 'val': 'C:/Users/PRADEEP/Documents/Aerial_Disaster_Rescue_AI/verified_only_val.txt', 'names': {0: 'person'}}
+  [PASS] dataset YAML contains required keys — All required keys present.
+Ultralytics resolved train=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\verified_only_train.txt | val=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\verified_only_val.txt | nc=1 | names={0: 'person'}
+  [PASS] Ultralytics resolves YAML and one person class — nc=1, names={0: 'person'}
+  [PASS] Ultralytics train/val entries resolve to list files — train exists=True, val exists=True
+
+5. VERIFIED-ONLY IMAGE LISTS
+
+[TRAIN] C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\verified_only_train.txt
+  non-empty lines=713 | image entries=713 | duplicate image entries=0
+  boxes=2146 (small=122, medium=817, large=1207) | empty-label images=1
+  missing images=0 | missing labels=0 | malformed=0 | invalid class=0 | invalid boxes=0
+  [PASS] train: all images and label files exist — 0 missing images; 0 missing labels
+  [PASS] train: labels are valid single-class YOLO boxes — 0 malformed; 0 wrong class; 0 invalid boxes
+  [PASS] train: no duplicate image entries — 0 duplicate entries
+  [PASS] train: counts match the verified split — {'images': 713, 'persons': 2146, 'small': 122, 'medium': 817, 'large': 1207}
+
+[VALIDATION] C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\verified_only_val.txt
+  non-empty lines=166 | image entries=166 | duplicate image entries=0
+  boxes=432 (small=34, medium=146, large=252) | empty-label images=0
+  missing images=0 | missing labels=0 | malformed=0 | invalid class=0 | invalid boxes=0
+  [PASS] validation: all images and label files exist — 0 missing images; 0 missing labels
+  [PASS] validation: labels are valid single-class YOLO boxes — 0 malformed; 0 wrong class; 0 invalid boxes
+  [PASS] validation: no duplicate image entries — 0 duplicate entries
+  [PASS] validation: counts match the verified split — {'images': 166, 'persons': 432, 'small': 34, 'medium': 146, 'large': 252}
+  [PASS] no train/validation image overlap — 0 shared images
+  [PASS] all listed images are inside pdd_yolo — 0 images outside dataset root
+
+6. OFFICIAL TEST-SET IMAGE CHECK
+  [PASS] no byte-identical official TEST images in train/val — 0 matching images
+
+7. ULTRALYTICS LABEL-CACHE FILES
+  train: existing cache copied to C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\phase3_preflight_20261117_130459\cache_backup\train_train.cache
+  val: existing cache copied to C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\phase3_preflight_20261117_130459\cache_backup\val_val.cache
+  [PASS] existing label caches identified/backed up — If present, cache copies are in this report folder. Ultralytics may regenerate caches on training.
+
+8. ULTRALYTICS ARGUMENT VALIDATION AND STEP ESTIMATES
+  [PASS] Ultralytics accepts batch 2, nbs 64 (default) — optimizer=AdamW, batch=2, nbs=64, imgsz=960
+  [PASS] Ultralytics accepts batch 2, nbs 16 — optimizer=AdamW, batch=2, nbs=16, imgsz=960
+  [PASS] Ultralytics accepts batch 3, nbs 16 — optimizer=AdamW, batch=3, nbs=16, imgsz=960
+  [PASS] Ultralytics accepts batch 4, nbs 16 — optimizer=AdamW, batch=4, nbs=16, imgsz=960
+  batch 2, nbs 64 (default): {'batches_per_epoch': 357, 'accumulate': 32, 'effective_batch_approx': 64, 'optimizer_steps_per_epoch_approx': 12, 'optimizer_steps_total_approx': 480, 'nbs': 64}
+  batch 2, nbs 16: {'batches_per_epoch': 357, 'accumulate': 8, 'effective_batch_approx': 16, 'optimizer_steps_per_epoch_approx': 45, 'optimizer_steps_total_approx': 1800, 'nbs': 16}
+  batch 3, nbs 16: {'batches_per_epoch': 238, 'accumulate': 5, 'effective_batch_approx': 15, 'optimizer_steps_per_epoch_approx': 48, 'optimizer_steps_total_approx': 1920, 'nbs': 16}
+  batch 4, nbs 16: {'batches_per_epoch': 179, 'accumulate': 4, 'effective_batch_approx': 16, 'optimizer_steps_per_epoch_approx': 45, 'optimizer_steps_total_approx': 1800, 'nbs': 16}
+  [PASS] optimizer-step estimates calculated — These are estimates; Ultralytics warmup, final partial batches and trainer details can affect exact counts.
+
+9. GPU MEMORY PROBE
+  [PASS] 960px batch 2 memory probe — incremental peak allocated=635 MiB; 80% of free-after-model=4034 MiB. This is a probe estimate, not a guarantee for full training.
+  [PASS] 960px batch 3 memory probe — incremental peak allocated=857 MiB; 80% of free-after-model=3946 MiB. This is a probe estimate, not a guarantee for full training.
+  [PASS] 960px batch 4 memory probe — incremental peak allocated=1134 MiB; 80% of free-after-model=3944 MiB. This is a probe estimate, not a guarantee for full training.
+
+============================================================================
+SUMMARY
+============================================================================
+  [PASS] CUDA device 0 available
+  [PASS] Ultralytics version
+  [PASS] baseline best.pt exists; SHA-256 recorded
+  [PASS] checkpoint is a single-class person detector
+  [PASS] checkpoint optimizer state
+  [PASS] new experiment directory does not already exist
+  [PASS] dataset YAML contains required keys
+  [PASS] Ultralytics resolves YAML and one person class
+  [PASS] Ultralytics train/val entries resolve to list files
+  [PASS] train: all images and label files exist
+  [PASS] train: labels are valid single-class YOLO boxes
+  [PASS] train: no duplicate image entries
+  [PASS] train: counts match the verified split
+  [PASS] validation: all images and label files exist
+  [PASS] validation: labels are valid single-class YOLO boxes
+  [PASS] validation: no duplicate image entries
+  [PASS] validation: counts match the verified split
+  [PASS] no train/validation image overlap
+  [PASS] all listed images are inside pdd_yolo
+  [PASS] no byte-identical official TEST images in train/val
+  [PASS] existing label caches identified/backed up
+  [PASS] Ultralytics accepts batch 2, nbs 64 (default)
+  [PASS] Ultralytics accepts batch 2, nbs 16
+  [PASS] Ultralytics accepts batch 3, nbs 16
+  [PASS] Ultralytics accepts batch 4, nbs 16
+  [PASS] optimizer-step estimates calculated
+  [PASS] 960px batch 2 memory probe
+  [PASS] 960px batch 3 memory probe
+  [PASS] 960px batch 4 memory probe
+
+29 PASS | 0 WARN | 0 FAIL
+No blocking FAILs detected. Review every WARN before training.

@@ -1,0 +1,48 @@
+C2A DATASET AUDIT
+Dataset: C:\Users\PRADEEP\Documents\dataset\C2A_Dataset\new_dataset3
+READ ONLY - original files untouched
+
+
+[train]
+images: 6129
+label_files: 6129
+medium_boxes: 66513
+boxes: 215821
+tiny_boxes: 52243
+small_boxes: 58831
+large_boxes: 38234
+extreme_aspect_boxes: 471
+
+[val]
+images: 2043
+label_files: 2043
+medium_boxes: 22588
+boxes: 72123
+tiny_boxes: 17861
+small_boxes: 19823
+large_boxes: 11851
+extreme_aspect_boxes: 156
+
+[test]
+images: 2043
+label_files: 2043
+small_boxes: 19678
+boxes: 72523
+medium_boxes: 22762
+large_boxes: 12677
+tiny_boxes: 17406
+extreme_aspect_boxes: 165
+
+[OVERALL]
+images: 10215
+label_files: 10215
+medium_boxes: 111863
+boxes: 360467
+tiny_boxes: 87510
+small_boxes: 98332
+large_boxes: 62762
+extreme_aspect_boxes: 792
+
+NOTE: Extreme aspect ratio is a review flag, not proof of a wrong annotation.
+Empty label files may be valid background images.
+This audit checks label structure and geometry, not whether each box truly encloses a person.

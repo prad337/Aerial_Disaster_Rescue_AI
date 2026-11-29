@@ -1,0 +1,40 @@
+{
+  "normal": {
+    "images_evaluated": 365,
+    "ground_truth_objects": 2755,
+    "true_positives": 2643,
+    "false_positives": 91,
+    "predictions": 2734,
+    "precision": 0.9667154352596927,
+    "recall": 0.9593466424682395,
+    "small_objects": 1523,
+    "small_true_positives": 1435,
+    "small_object_recall": 0.9422193040052528
+  },
+  "tiled": {
+    "images_evaluated": 365,
+    "ground_truth_objects": 2755,
+    "true_positives": 2339,
+    "false_positives": 1297,
+    "predictions": 3636,
+    "precision": 0.6432893289328933,
+    "recall": 0.8490018148820326,
+    "small_objects": 1523,
+    "small_true_positives": 1425,
+    "small_object_recall": 0.9356533158240316
+  },
+  "settings": {
+    "confidence_threshold": 0.25,
+    "matching_iou_threshold": 0.5,
+    "nms_iou_threshold": 0.45,
+    "max_detections_per_image": 300,
+    "tile_size": 640,
+    "tile_overlap": 0.25,
+    "tile_edge_margin_pixels": 64,
+    "note": "Recall/precision comparison, not mAP. Both methods use the same model, confidence threshold, test images and ground-truth labels. Tiled inference applies boundary filtering and global class-wise NMS."
+  },
+  "improvement_percentage_points": {
+    "overall_recall": -11.03448275862069,
+    "small_object_recall": -0.6565988181221227
+  }
+}

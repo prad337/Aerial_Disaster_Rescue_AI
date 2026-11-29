@@ -1,0 +1,22 @@
+{
+    "model": "fine_tuned_yolo11n",
+    "images": 65,
+    "ground_truth": 947,
+    "predictions_at_0.25": 537,
+    "true_positives": 435,
+    "false_positives": 102,
+    "missed": 512,
+    "precision_at_0.25": 0.8100558659217877,
+    "recall_at_0.25": 0.4593453009503696,
+    "F1_at_0.25": 0.5862533692722373,
+    "AP50_101_point": 0.5699742512146592,
+    "small_GT": 353,
+    "small_TP_at_0.25": 76,
+    "small_recall_at_0.25": 0.21529745042492918,
+    "AP_inference_confidence": 0.001,
+    "fixed_metric_confidence": 0.25,
+    "prediction_NMS_IoU": 0.5,
+    "matching_IoU": 0.5,
+    "image_size": 640,
+    "small_object_area_threshold": 1024
+}

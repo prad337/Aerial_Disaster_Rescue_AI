@@ -1,0 +1,196 @@
+============================================================================
+POST-DISASTER-DATASET-MAIN : READ-ONLY AUDIT
+============================================================================
+Dataset : C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\Post-Disaster-Dataset-main
+Output  : C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\post_disaster_audit_20261116_005514
+Sets audited      : train=train, validate=validate, test=test
+Reference sources : ref_p70_70_percent_test=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\dataset\70_percent\70_percent_test\images, ref_p70_70_percent_train=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\dataset\70_percent\70_percent_train\images, ref_p70_70_percent_val=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\dataset\70_percent\70_percent_val\images, ref_pdd_yolo_train=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\pdd_yolo\images\train, ref_pdd_yolo_val=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\pdd_yolo\images\val, ref_external_eval=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\external_eval\images, ref_155real_survivor=C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\Post-Disaster-Dataset-main\155real survivor
+
+Reference path discovery (missing paths are reported; attribution is incomplete when a source is absent):
+  [FOUND] 70_percent: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\dataset\70_percent (3 image folder(s))
+  [FOUND] pdd_yolo reference: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\pdd_yolo (2/2 expected image folders found)
+  [FOUND] external_eval reference: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\external_eval\images (found)
+  [FOUND] 155real survivor auxiliary source: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\Post-Disaster-Dataset-main\155real survivor (found; reference only, not an official split)
+
+============================================================================
+A. DATASET STRUCTURE
+============================================================================
+  [dir ] 155real survivor             images=4      .txt=0      subfolders=[]
+  [file] model                        91 bytes
+  [file] README.md                    1849 bytes
+  [dir ] test                         images=112    .txt=69     subfolders=['20ManyPerson', '4PartPerson', '7PartTiny', '81other']
+  [dir ] train                        images=708    .txt=708    subfolders=['images', 'labels']
+  [dir ] validate                     images=171    .txt=172    subfolders=['images', 'labels']
+
+  README (README.md) first 60 lines:
+    | # Post-Disaster-Dataset
+    |  A post-disaster survivor dataset is used for UAV post-disaster personnel search and rescue and statistics, it contains the real-world post-disaster U
+    | 
+    | 
+    | File "879real survivor" is a collection of survivors' images of post-disaster ruins for UAV search and rescue. It contains 879 images and correspondin
+    | 
+    | File "155real survivor" is the test dataset from reference [1][2], containing four email screenshots. In this study, 155 images out of 250 images and 
+    | 
+    | File "112TinyPerson" is the corresponding post-disaster crowd image and the corresponding "label" file.
+    | 
+    | The "label" files are the tex file in YOLO format.
+    | 
+    | 
+    | 
+    | 
+    | [1] Zhang N, Nex F, Vosselman G, et al. Unsupervised harmonious image composition for disaster victim detection[J]. The International Archives of the 
+    | 
+    | [2] Zhang N, Nex F, Vosselman G, et al. Training a disaster victim detection network for UAV search and rescue using harmonious composite images[J]. R
+    | 
+    | # Detection-Models
+    | The models and codes are available. [Click here](https://github.com/yangguanghaiann/Detection-Models)
+    | 
+    | 
+    | # Bibtex
+    | ```
+    | @article{song2023pdd,
+    |   title={PDD: post-disaster dataset for human detection and performance evaluation},
+    |   author={Song, Haoqian and Song, Weiwei and Cheng, Long and Wei, Yue and Cui, Jinqiang},
+    |   journal={IEEE Transactions on Instrumentation and Measurement},
+    |   year={2023},
+    |   volume={73},
+    |   articlenumber={5501214},
+    |   pages={1--14},
+    |   month={Dec.},
+    |   publisher={IEEE}
+    | }
+    | ```
+
+Hashing and reading 991 dataset images + 2772 reference images ...
+
+============================================================================
+A/B. PER-SPLIT COUNTS AND ANNOTATION QUALITY
+============================================================================
+
+[train] (train)
+  images 708 | labels found 708 | missing 0 | empty 1
+  persons 2082 | per image mean 2.94, median 2.0, max 24
+  dimensions {'640x640': 33, '612x612': 25, '1080x1080': 19, '1080x720': 18, '1200x800': 18, '1200x675': 15} | formats {'PNG/.png': 62, 'JPEG/.png': 245, 'JPEG/.jpg': 401}
+  box size (sqrt area px) {'p05': 28.74, 'p25': 59.94, 'p50': 102.56, 'p75': 183.91, 'p95': 366.36}
+  size classes small/medium/large: {'small': 147, 'medium': 840, 'large': 1095}  ({'small': 7.1, 'medium': 40.3, 'large': 52.6} %)  tiny<16px: 0.7 %
+  label issues: none
+  unusual patterns: {'images_with_>100_boxes': 0, 'boxes_covering_>25pct_of_image': 86, 'boxes_extreme_aspect(h/w>8 or <0.125)': 1, 'most_common_box_size_share_pct': 0.1}
+
+[validate] (validate)
+  images 171 | labels found 171 | missing 0 | empty 0
+  persons 496 | per image mean 2.9, median 2, max 11
+  dimensions {'1200x800': 8, '1024x683': 5, '1024x576': 5, '1200x675': 4, '1050x549': 3, '1200x900': 3} | formats {'JPEG/.jpg': 140, 'PNG/.jpg': 31}
+  box size (sqrt area px) {'p05': 40.64, 'p25': 91.57, 'p50': 170.0, 'p75': 264.34, 'p95': 491.49}
+  size classes small/medium/large: {'small': 9, 'medium': 123, 'large': 364}  ({'small': 1.8, 'medium': 24.8, 'large': 73.4} %)  tiny<16px: 0.0 %
+  label issues: none
+  unusual patterns: {'images_with_>100_boxes': 0, 'boxes_covering_>25pct_of_image': 36, 'boxes_extreme_aspect(h/w>8 or <0.125)': 0, 'most_common_box_size_share_pct': 0.4}
+
+[test] (test)
+  images 112 | labels found 65 | missing 47 | empty 0
+  persons 947 | per image mean 8.46, median 3.0, max 52
+  dimensions {'1080x1080': 15, '640x640': 12, '612x612': 5, '1080x810': 4, '640x360': 2, '1024x768': 2} | formats {'PNG/.png': 19, 'JPEG/.png': 93}
+  box size (sqrt area px) {'p05': 12.71, 'p25': 24.74, 'p50': 41.81, 'p75': 69.58, 'p95': 156.18}
+  size classes small/medium/large: {'small': 353, 'medium': 445, 'large': 149}  ({'small': 37.3, 'medium': 47.0, 'large': 15.7} %)  tiny<16px: 9.3 %
+  label issues: {'missing_label_file': 47, 'near_duplicate_boxes_iou>0.9': 1}
+  unusual patterns: {'images_with_>100_boxes': 0, 'boxes_covering_>25pct_of_image': 1, 'boxes_extreme_aspect(h/w>8 or <0.125)': 1, 'most_common_box_size_share_pct': 0.3}
+
+============================================================================
+C. CROSS-SPLIT LEAKAGE INVESTIGATION
+============================================================================
+  exact-duplicate file pairs inside the same split (redundancy, not leakage): 1
+  near-duplicate (dHash<=3) pairs inside the same split: {'train': 17, 'validate': 3, 'test': 4}
+  candidate cross-split pairs collected: 1007
+  geometric verification: 937 pairs queued (budget 4000); 0 candidate pairs will remain UNVERIFIED because of the budget
+
+  Pair counts by tier and split pair  (pairs / unique images in A / unique images in B)
+   train <-> validate
+      tier 1 CONFIRMED_EXACT_DUPLICATE         0 pairs       0 / 0     
+      tier 2 STRONG_SCENE_OVERLAP             26 pairs      18 / 17    
+      tier 3 SIMILARITY_CANDIDATE            290 pairs     160 / 72    
+      tier 4 FILENAME_FRAME_SUSPICION          0 pairs       0 / 0     
+   train <-> test
+      tier 1 CONFIRMED_EXACT_DUPLICATE         0 pairs       0 / 0     
+      tier 2 STRONG_SCENE_OVERLAP              4 pairs       3 / 3     
+      tier 3 SIMILARITY_CANDIDATE            274 pairs     162 / 57    
+      tier 4 FILENAME_FRAME_SUSPICION        382 pairs     198 / 104   
+   validate <-> test
+      tier 1 CONFIRMED_EXACT_DUPLICATE         0 pairs       0 / 0     
+      tier 2 STRONG_SCENE_OVERLAP              0 pairs       0 / 0     
+      tier 3 SIMILARITY_CANDIDATE             31 pairs      24 / 23    
+      tier 4 FILENAME_FRAME_SUSPICION          0 pairs       0 / 0     
+
+  Verified overlap types (tier 2):
+      train<->test                same_scene_different_scale_or_crop      2
+      train<->test                same_scene_shifted_view                 2
+      train<->validate            same_scene_different_scale_or_crop      17
+      train<->validate            same_scene_shifted_view                 9
+  In verified pairs, 92 of 102 projected annotated people from the first image land on an annotated person in the second (IoU>=0.5).
+
+============================================================================
+E. SEQUENCES, SPLIT INDEPENDENCE, GROUPS
+============================================================================
+  filename-derived sequences: 7; present in >=2 sets: 4  (filename evidence only)
+   train: 684/708 images belong to a filename-sequence that also appears in another set
+   validate: 122/122 images belong to a filename-sequence that also appears in another set
+   test: 112/112 images belong to a filename-sequence that also appears in another set
+  Filename patterns per set: train: {'prefix_frame': 708}; validate: {'prefix_frame': 122, 'unmatched': 49}; test: {'prefix_frame': 112}
+  Example stems: train: ['0.355691', '02_0005', '02_0017']; validate: ['921159449708060672_0', '921178221084897281_0', '921316214441463808_0']; test: ['05_01_0009', '05_01_0103', '05_01_0117-1']
+
+  Per-split independence (unique images with a partner in ANOTHER set):
+   train                   CONFIRMED OVERLAP (tier 1-2 evidence)
+      verified (tier<=2): 21/708 (3.0%) by set {'validate': 18, 'test': 3};  candidates (tier<=3): 246;  any flag (tier<=4): 373
+   validate                CONFIRMED OVERLAP (tier 1-2 evidence)
+      verified (tier<=2): 17/171 (9.9%) by set {'train': 17, 'test': 0};  candidates (tier<=3): 84;  any flag (tier<=4): 84
+   test                    CONFIRMED OVERLAP (tier 1-2 evidence)
+      verified (tier<=2): 3/112 (2.7%) by set {'train': 3, 'validate': 0};  candidates (tier<=3): 61;  any flag (tier<=4): 109
+  NOTE: 0 candidate pairs were not geometrically verified (budget); verified counts are therefore LOWER BOUNDS.
+  NOTE: scene overlap with tiny/low-texture images or very different viewpoints can evade ORB matching; absence of evidence is not proof of independence.
+  groups (verified overlap + same filename sequence/parent): 55; spanning >=2 splits: 3 containing 918 images (written to groups_for_group_wise_split.csv; no data was moved)
+
+============================================================================
+D. SOURCE IDENTIFICATION
+============================================================================
+  main images with byte-identical match in a reference source: 944
+  geometric verification against reference sources: 0 candidate pairs (budget 1500)
+
+  Source attribution (content/hash evidence only; folder names are NOT used as evidence):
+   train: ref_pdd_yolo_train[HIGH]=572, ref_pdd_yolo_val[HIGH]=136
+   validate: ref_pdd_yolo_train[HIGH]=131, ref_pdd_yolo_val[HIGH]=40
+   test: ref_external_eval[HIGH]=65, UNATTRIBUTED[NONE]=47
+
+  Likely source GROUPS by shared signature (filename pattern | resolution | extension) - a weak hint only:
+   prefix_frame | 640x640 | .png                     train=33  validate=0  test=12
+   prefix_frame | 1080x1080 | .png                   train=19  validate=0  test=15
+   prefix_frame | 612x612 | .png                     train=25  validate=0  test=5
+   prefix_frame | 1200x800 | .jpg                    train=18  validate=8  test=0
+   prefix_frame | 1080x720 | .png                    train=18  validate=0  test=2
+   prefix_frame | 1200x675 | .jpg                    train=15  validate=4  test=0
+   prefix_frame | 1200x900 | .jpg                    train=13  validate=3  test=0
+   prefix_frame | 1200x630 | .jpg                    train=10  validate=2  test=0
+   prefix_frame | 1080x718 | .png                    train=11  validate=0  test=0
+   prefix_frame | 1024x683 | .jpg                    train=6  validate=5  test=0
+   prefix_frame | 1024x576 | .jpg                    train=5  validate=5  test=0
+   prefix_frame | 1080x810 | .png                    train=4  validate=0  test=4
+   prefix_frame | 1200x628 | .jpg                    train=7  validate=1  test=0
+   prefix_frame | 1100x619 | .jpg                    train=5  validate=2  test=0
+   prefix_frame | 640x360 | .jpg                     train=5  validate=2  test=0
+
+  Writing montage images of representative pairs ...
+  random unflagged control pairs that nevertheless verified as same-scene: 0/9 (false-positive check; should be 0, or the verifier is too permissive)
+
+============================================================================
+FINAL EVIDENCE-BASED ASSESSMENT
+============================================================================
+  Rules: CONFIRMED = at least one tier 1-2 pair; SUSPICIOUS = only tier 3-4; otherwise no evidence found (not proof of independence).
+  train                   CONFIRMED OVERLAP (tier 1-2 evidence)  | verified 21/708 images (3.0%)
+  validate                CONFIRMED OVERLAP (tier 1-2 evidence)  | verified 17/171 images (9.9%)
+  test                    CONFIRMED OVERLAP (tier 1-2 evidence)  | verified 3/112 images (2.7%)
+
+  Test set: 3 of 112 images have verified overlap with another set; 109 test images show no verified overlap and can be used as a cautious 'clean subset' (see image_exposure.csv).
+  Validation set: 17 of 171 images verified-overlapping with another set; validation scores and best.pt selection are optimistic to that extent.
+  Implication for existing results: any metric measured on images with verified overlap to training data overstates generalisation. Compare the metrics on the exposed vs non-exposed subsets (image_exposure.csv) before trusting earlier numbers.
+  Use groups_for_group_wise_split.csv to build a group-wise split in a SEPARATE folder in a later step.
+
+============================================================================
+READ-ONLY CHECK: dataset snapshot before (1946, 225431425) / after (1946, 225431425) -> UNCHANGED
+============================================================================

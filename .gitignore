@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv_win/
+venv/
+env/
+
+# Datasets and local data folders
+data/
+dataset/
+datasets/
+pdd_yolo/
+Post-Disaster-Dataset-main/
+external_eval/
+external_test/
+*.cache
+
+# Model checkpoints (include only the final fine-tuned checkpoint)
+*.pt
+*.pth
+*.onnx
+!training/final_model/best.pt
+
+# Generated outputs and logs
+runs/
+outputs/
+*.log
+
+# Large archives and raw dumps
+*.zip
+evaluation/fp_comparison_20261125_095622/*/*.png
+audit_reports/c2a_box_audit.csv
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak

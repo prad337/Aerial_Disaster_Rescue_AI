@@ -1,0 +1,283 @@
+{
+  "project": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI",
+  "output_dir": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\audit_outputs\\phase3_preflight_20261117_130459",
+  "results": [
+    {
+      "check": "CUDA device 0 available",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Ultralytics version",
+      "status": "PASS",
+      "detail": "8.4.175"
+    },
+    {
+      "check": "baseline best.pt exists; SHA-256 recorded",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "checkpoint is a single-class person detector",
+      "status": "PASS",
+      "detail": "{0: 'person'}"
+    },
+    {
+      "check": "checkpoint optimizer state",
+      "status": "PASS",
+      "detail": "No optimizer state; fine-tuning will initialise a fresh optimizer."
+    },
+    {
+      "check": "new experiment directory does not already exist",
+      "status": "PASS",
+      "detail": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\training\\disaster_rescue_v3_finetune_960"
+    },
+    {
+      "check": "dataset YAML contains required keys",
+      "status": "PASS",
+      "detail": "All required keys present."
+    },
+    {
+      "check": "Ultralytics resolves YAML and one person class",
+      "status": "PASS",
+      "detail": "nc=1, names={0: 'person'}"
+    },
+    {
+      "check": "Ultralytics train/val entries resolve to list files",
+      "status": "PASS",
+      "detail": "train exists=True, val exists=True"
+    },
+    {
+      "check": "train: all images and label files exist",
+      "status": "PASS",
+      "detail": "0 missing images; 0 missing labels"
+    },
+    {
+      "check": "train: labels are valid single-class YOLO boxes",
+      "status": "PASS",
+      "detail": "0 malformed; 0 wrong class; 0 invalid boxes"
+    },
+    {
+      "check": "train: no duplicate image entries",
+      "status": "PASS",
+      "detail": "0 duplicate entries"
+    },
+    {
+      "check": "train: counts match the verified split",
+      "status": "PASS",
+      "detail": "{'images': 713, 'persons': 2146, 'small': 122, 'medium': 817, 'large': 1207}"
+    },
+    {
+      "check": "validation: all images and label files exist",
+      "status": "PASS",
+      "detail": "0 missing images; 0 missing labels"
+    },
+    {
+      "check": "validation: labels are valid single-class YOLO boxes",
+      "status": "PASS",
+      "detail": "0 malformed; 0 wrong class; 0 invalid boxes"
+    },
+    {
+      "check": "validation: no duplicate image entries",
+      "status": "PASS",
+      "detail": "0 duplicate entries"
+    },
+    {
+      "check": "validation: counts match the verified split",
+      "status": "PASS",
+      "detail": "{'images': 166, 'persons': 432, 'small': 34, 'medium': 146, 'large': 252}"
+    },
+    {
+      "check": "no train/validation image overlap",
+      "status": "PASS",
+      "detail": "0 shared images"
+    },
+    {
+      "check": "all listed images are inside pdd_yolo",
+      "status": "PASS",
+      "detail": "0 images outside dataset root"
+    },
+    {
+      "check": "no byte-identical official TEST images in train/val",
+      "status": "PASS",
+      "detail": "0 matching images"
+    },
+    {
+      "check": "existing label caches identified/backed up",
+      "status": "PASS",
+      "detail": "If present, cache copies are in this report folder. Ultralytics may regenerate caches on training."
+    },
+    {
+      "check": "Ultralytics accepts batch 2, nbs 64 (default)",
+      "status": "PASS",
+      "detail": "optimizer=AdamW, batch=2, nbs=64, imgsz=960"
+    },
+    {
+      "check": "Ultralytics accepts batch 2, nbs 16",
+      "status": "PASS",
+      "detail": "optimizer=AdamW, batch=2, nbs=16, imgsz=960"
+    },
+    {
+      "check": "Ultralytics accepts batch 3, nbs 16",
+      "status": "PASS",
+      "detail": "optimizer=AdamW, batch=3, nbs=16, imgsz=960"
+    },
+    {
+      "check": "Ultralytics accepts batch 4, nbs 16",
+      "status": "PASS",
+      "detail": "optimizer=AdamW, batch=4, nbs=16, imgsz=960"
+    },
+    {
+      "check": "optimizer-step estimates calculated",
+      "status": "PASS",
+      "detail": "These are estimates; Ultralytics warmup, final partial batches and trainer details can affect exact counts."
+    },
+    {
+      "check": "960px batch 2 memory probe",
+      "status": "PASS",
+      "detail": "incremental peak allocated=635 MiB; 80% of free-after-model=4034 MiB. This is a probe estimate, not a guarantee for full training."
+    },
+    {
+      "check": "960px batch 3 memory probe",
+      "status": "PASS",
+      "detail": "incremental peak allocated=857 MiB; 80% of free-after-model=3946 MiB. This is a probe estimate, not a guarantee for full training."
+    },
+    {
+      "check": "960px batch 4 memory probe",
+      "status": "PASS",
+      "detail": "incremental peak allocated=1134 MiB; 80% of free-after-model=3944 MiB. This is a probe estimate, not a guarantee for full training."
+    }
+  ],
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "total_MiB": 6140,
+    "free_MiB_at_start": 5072
+  },
+  "baseline_checkpoint": {
+    "path": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\training\\disaster_rescue_v2-4\\weights\\best.pt",
+    "sha256": "f97d20a1b20173a52c4e8b20dddad7f07dd9e3270caffa32e5c66e3206d3cf3d",
+    "bytes": 5498138
+  },
+  "splits": {
+    "train": {
+      "images": 713,
+      "persons": 2146,
+      "small": 122,
+      "medium": 817,
+      "large": 1207,
+      "empty_labels": 1,
+      "missing_images": 0,
+      "missing_labels": 0,
+      "malformed_lines": 0,
+      "invalid_class_lines": 0,
+      "invalid_box_lines": 0,
+      "duplicate_images": 0
+    },
+    "validation": {
+      "images": 166,
+      "persons": 432,
+      "small": 34,
+      "medium": 146,
+      "large": 252,
+      "empty_labels": 0,
+      "missing_images": 0,
+      "missing_labels": 0,
+      "malformed_lines": 0,
+      "invalid_class_lines": 0,
+      "invalid_box_lines": 0,
+      "duplicate_images": 0
+    }
+  },
+  "label_caches": [
+    {
+      "split": "train",
+      "path": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\labels\\train.cache",
+      "exists": true,
+      "backup": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\audit_outputs\\phase3_preflight_20261117_130459\\cache_backup\\train_train.cache"
+    },
+    {
+      "split": "val",
+      "path": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\labels\\val.cache",
+      "exists": true,
+      "backup": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\audit_outputs\\phase3_preflight_20261117_130459\\cache_backup\\val_val.cache"
+    }
+  ],
+  "optimizer_step_estimates": {
+    "batch 2, nbs 64 (default)": {
+      "batches_per_epoch": 357,
+      "accumulate": 32,
+      "effective_batch_approx": 64,
+      "optimizer_steps_per_epoch_approx": 12,
+      "optimizer_steps_total_approx": 480,
+      "nbs": 64
+    },
+    "batch 2, nbs 16": {
+      "batches_per_epoch": 357,
+      "accumulate": 8,
+      "effective_batch_approx": 16,
+      "optimizer_steps_per_epoch_approx": 45,
+      "optimizer_steps_total_approx": 1800,
+      "nbs": 16
+    },
+    "batch 3, nbs 16": {
+      "batches_per_epoch": 238,
+      "accumulate": 5,
+      "effective_batch_approx": 15,
+      "optimizer_steps_per_epoch_approx": 48,
+      "optimizer_steps_total_approx": 1920,
+      "nbs": 16
+    },
+    "batch 4, nbs 16": {
+      "batches_per_epoch": 179,
+      "accumulate": 4,
+      "effective_batch_approx": 16,
+      "optimizer_steps_per_epoch_approx": 45,
+      "optimizer_steps_total_approx": 1800,
+      "nbs": 16
+    }
+  },
+  "vram_probe": {
+    "2": {
+      "batch": 2,
+      "mode": "real detection loss",
+      "free_before_model_MiB": 5072,
+      "free_after_model_MiB": 5042,
+      "baseline_allocated_MiB": 10,
+      "baseline_reserved_MiB": 30,
+      "peak_allocated_total_MiB": 645,
+      "peak_reserved_total_MiB": 698,
+      "incremental_peak_allocated_MiB": 635,
+      "incremental_peak_reserved_MiB": 668,
+      "80pct_of_free_after_model_MiB": 4034,
+      "headroom_rule_passed": true
+    },
+    "3": {
+      "batch": 3,
+      "mode": "real detection loss",
+      "free_before_model_MiB": 4958,
+      "free_after_model_MiB": 4932,
+      "baseline_allocated_MiB": 74,
+      "baseline_reserved_MiB": 94,
+      "peak_allocated_total_MiB": 931,
+      "peak_reserved_total_MiB": 1062,
+      "incremental_peak_allocated_MiB": 857,
+      "incremental_peak_reserved_MiB": 968,
+      "80pct_of_free_after_model_MiB": 3946,
+      "headroom_rule_passed": true
+    },
+    "4": {
+      "batch": 4,
+      "mode": "real detection loss",
+      "free_before_model_MiB": 4956,
+      "free_after_model_MiB": 4930,
+      "baseline_allocated_MiB": 74,
+      "baseline_reserved_MiB": 94,
+      "peak_allocated_total_MiB": 1208,
+      "peak_reserved_total_MiB": 1390,
+      "incremental_peak_allocated_MiB": 1134,
+      "incremental_peak_reserved_MiB": 1296,
+      "80pct_of_free_after_model_MiB": 3944,
+      "headroom_rule_passed": true
+    }
+  }
+}

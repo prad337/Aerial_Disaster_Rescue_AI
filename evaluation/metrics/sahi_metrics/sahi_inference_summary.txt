@@ -1,0 +1,18 @@
+SAHI INFERENCE EVALUATION
+========================================
+Images evaluated: 65
+Ground truth: 947
+Predictions: 884
+True positives: 474
+False positives: 410
+Missed persons: 473
+Precision: 0.5362
+Recall: 0.5005
+F1 Score: 0.5177
+Small GT objects: 353
+Small true positives: 142
+Small-object recall: 0.4023
+Slice size: 256x256
+Overlap: 0.25
+Confidence: 0.25
+IoU matching threshold: 0.5

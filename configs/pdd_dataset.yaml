@@ -1,0 +1,10 @@
+# Post-Disaster Dataset (PDD) Verified-Split Configuration (Example / Template)
+# Update 'path' to point to your local PDD YOLO directory, or set PDD_DATASET_DIR.
+# Dataset images and labels are NOT included in this repository.
+
+path: ./data/pdd_yolo
+train: configs/verified_only_train.txt
+val: configs/verified_only_val.txt
+
+names:
+  0: person

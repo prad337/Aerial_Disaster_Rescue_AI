@@ -1,0 +1,384 @@
+{
+  "yaml": {
+    "path": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo",
+    "train": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\images\\train",
+    "val": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\images\\val",
+    "names": {
+      "0": "person"
+    }
+  },
+  "train": {
+    "folder": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\images\\train",
+    "images": 703,
+    "labels_found": 703,
+    "missing_labels": 0,
+    "empty_labels": 1,
+    "persons": 2119,
+    "boxes_per_image": {
+      "mean": 3.01,
+      "median": 2,
+      "max": 24
+    },
+    "label_folders": {
+      "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\labels\\train": 703
+    },
+    "class_ids": {
+      "0": 2119
+    },
+    "dimensions": {
+      "640x640": 28,
+      "1200x800": 22,
+      "612x612": 20,
+      "1080x1080": 18,
+      "1200x675": 16,
+      "1080x720": 14,
+      "1024x683": 11,
+      "1200x900": 11
+    },
+    "extensions": {
+      ".png": 256,
+      ".jpg": 447
+    },
+    "issues": {},
+    "sqrt_area_px_quantiles": {
+      "p05": 31.1,
+      "p25": 62.1,
+      "p50": 112.0,
+      "p75": 202.8,
+      "p95": 401.9
+    },
+    "small": 120,
+    "medium": 809,
+    "large": 1190,
+    "tiny_lt_16x16": 9,
+    "small_pct": 5.7,
+    "medium_pct": 38.2,
+    "large_pct": 56.2,
+    "tiny_pct": 0.4,
+    "effective_size_after_resize": {
+      "640": {
+        "median_side_px": 87.5,
+        "pct_lt_8px": 0.0,
+        "pct_lt_16px": 0.3
+      },
+      "960": {
+        "median_side_px": 131.3,
+        "pct_lt_8px": 0.0,
+        "pct_lt_16px": 0.0
+      },
+      "1280": {
+        "median_side_px": 175.1,
+        "pct_lt_8px": 0.0,
+        "pct_lt_16px": 0.0
+      }
+    }
+  },
+  "val": {
+    "folder": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\images\\val",
+    "images": 176,
+    "labels_found": 176,
+    "missing_labels": 0,
+    "empty_labels": 0,
+    "persons": 459,
+    "boxes_per_image": {
+      "mean": 2.61,
+      "median": 2.0,
+      "max": 16
+    },
+    "label_folders": {
+      "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\labels\\val": 176
+    },
+    "class_ids": {
+      "0": 459
+    },
+    "dimensions": {
+      "612x612": 5,
+      "640x640": 5,
+      "1200x900": 5,
+      "1080x720": 4,
+      "1200x628": 4,
+      "1200x800": 4,
+      "1200x630": 3,
+      "1200x675": 3
+    },
+    "extensions": {
+      ".png": 51,
+      ".jpg": 125
+    },
+    "issues": {},
+    "sqrt_area_px_quantiles": {
+      "p05": 25.9,
+      "p25": 66.3,
+      "p50": 121.7,
+      "p75": 207.1,
+      "p95": 385.0
+    },
+    "small": 36,
+    "medium": 154,
+    "large": 269,
+    "tiny_lt_16x16": 6,
+    "small_pct": 7.8,
+    "medium_pct": 33.6,
+    "large_pct": 58.6,
+    "tiny_pct": 1.3,
+    "effective_size_after_resize": {
+      "640": {
+        "median_side_px": 96.5,
+        "pct_lt_8px": 0.0,
+        "pct_lt_16px": 1.1
+      },
+      "960": {
+        "median_side_px": 144.8,
+        "pct_lt_8px": 0.0,
+        "pct_lt_16px": 0.2
+      },
+      "1280": {
+        "median_side_px": 193.1,
+        "pct_lt_8px": 0.0,
+        "pct_lt_16px": 0.0
+      }
+    }
+  },
+  "leakage_inside_pdd_yolo": {
+    "exact_val_images_also_in_train": 0,
+    "dhash<=6_pairs": 10,
+    "dhash<=6_unique_val": 9,
+    "dhash<=6_unique_train": 10,
+    "frame_neighbour_pairs": 147,
+    "frame_neighbour_unique_val": 51,
+    "frame_neighbour_unique_train": 110
+  },
+  "official_mapping": {
+    "official_train": {
+      "images": 708,
+      "annotated": 708
+    },
+    "official_validate": {
+      "images": 171,
+      "annotated": 171
+    },
+    "official_test": {
+      "images": 112,
+      "annotated": 65
+    },
+    "official_155real survivor": {
+      "images": 4,
+      "annotated": 0
+    },
+    "pdd_yolo_train_identical_to": {
+      "train": 572,
+      "validate": 131,
+      "test": 0,
+      "155real survivor": 0
+    },
+    "pdd_yolo_train_not_in_official": 0,
+    "pdd_yolo_val_identical_to": {
+      "train": 136,
+      "validate": 40,
+      "test": 0,
+      "155real survivor": 0
+    },
+    "pdd_yolo_val_not_in_official": 0,
+    "pdd_yolo_in_official_test": 0,
+    "external_eval_images": 65,
+    "external_eval_in_pdd_yolo": 0
+  },
+  "runs": {
+    "disaster_rescue_v2": {
+      "weights": {},
+      "args": {
+        "model": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\yolo11n.pt",
+        "data": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd.yaml",
+        "epochs": 50,
+        "patience": 100,
+        "imgsz": 640,
+        "batch": 4,
+        "optimizer": "auto",
+        "lr0": 0.01,
+        "lrf": 0.01,
+        "momentum": 0.937,
+        "weight_decay": 0.0005,
+        "warmup_epochs": 3.0,
+        "cos_lr": false,
+        "close_mosaic": 10,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "copy_paste": 0.0,
+        "scale": 0.5,
+        "translate": 0.1,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "degrees": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "freeze": null,
+        "amp": true,
+        "seed": 0,
+        "deterministic": true,
+        "workers": 2,
+        "rect": false,
+        "multi_scale": 0.0
+      },
+      "derived_optimizer_steps_total": 550
+    },
+    "disaster_rescue_v2-2": {
+      "weights": {},
+      "args": {
+        "model": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\yolo11n.pt",
+        "data": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd.yaml",
+        "epochs": 50,
+        "patience": 100,
+        "imgsz": 640,
+        "batch": 4,
+        "optimizer": "auto",
+        "lr0": 0.01,
+        "lrf": 0.01,
+        "momentum": 0.937,
+        "weight_decay": 0.0005,
+        "warmup_epochs": 3.0,
+        "cos_lr": false,
+        "close_mosaic": 10,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "copy_paste": 0.0,
+        "scale": 0.5,
+        "translate": 0.1,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "degrees": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "freeze": null,
+        "amp": true,
+        "seed": 0,
+        "deterministic": true,
+        "workers": 2,
+        "rect": false,
+        "multi_scale": 0.0
+      },
+      "derived_optimizer_steps_total": 550
+    },
+    "disaster_rescue_v2-3": {
+      "weights": {
+        "best.pt": 5498138,
+        "last.pt": 5498138
+      },
+      "args": {
+        "model": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\yolo11n.pt",
+        "data": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd.yaml",
+        "epochs": 50,
+        "patience": 100,
+        "imgsz": 640,
+        "batch": 4,
+        "optimizer": "auto",
+        "lr0": 0.01,
+        "lrf": 0.01,
+        "momentum": 0.937,
+        "weight_decay": 0.0005,
+        "warmup_epochs": 3.0,
+        "cos_lr": false,
+        "close_mosaic": 10,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "copy_paste": 0.0,
+        "scale": 0.5,
+        "translate": 0.1,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "degrees": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "freeze": null,
+        "amp": true,
+        "seed": 0,
+        "deterministic": true,
+        "workers": 2,
+        "rect": false,
+        "multi_scale": 0.0
+      },
+      "derived_optimizer_steps_total": 550,
+      "results": {
+        "epochs": 50,
+        "best_epoch": "50",
+        "best": {
+          "metrics/precision(B)": 0.8492,
+          "metrics/recall(B)": 0.7516,
+          "metrics/mAP50(B)": 0.8265,
+          "metrics/mAP50-95(B)": 0.5697
+        },
+        "last": {
+          "metrics/precision(B)": 0.8492,
+          "metrics/recall(B)": 0.7516,
+          "metrics/mAP50(B)": 0.8265,
+          "metrics/mAP50-95(B)": 0.5697
+        }
+      }
+    },
+    "disaster_rescue_v2-4": {
+      "weights": {
+        "best.pt": 5498138,
+        "last.pt": 5498138
+      },
+      "args": {
+        "model": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\yolo11n.pt",
+        "data": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd.yaml",
+        "epochs": 50,
+        "patience": 100,
+        "imgsz": 640,
+        "batch": 4,
+        "optimizer": "auto",
+        "lr0": 0.01,
+        "lrf": 0.01,
+        "momentum": 0.937,
+        "weight_decay": 0.0005,
+        "warmup_epochs": 3.0,
+        "cos_lr": false,
+        "close_mosaic": 10,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "copy_paste": 0.0,
+        "scale": 0.5,
+        "translate": 0.1,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "degrees": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "freeze": null,
+        "amp": true,
+        "seed": 0,
+        "deterministic": true,
+        "workers": 2,
+        "rect": false,
+        "multi_scale": 0.0
+      },
+      "derived_optimizer_steps_total": 550,
+      "results": {
+        "epochs": 50,
+        "best_epoch": "50",
+        "best": {
+          "metrics/precision(B)": 0.8492,
+          "metrics/recall(B)": 0.7516,
+          "metrics/mAP50(B)": 0.8265,
+          "metrics/mAP50-95(B)": 0.5697
+        },
+        "last": {
+          "metrics/precision(B)": 0.8492,
+          "metrics/recall(B)": 0.7516,
+          "metrics/mAP50(B)": 0.8265,
+          "metrics/mAP50-95(B)": 0.5697
+        }
+      },
+      "checkpoint": {
+        "epoch": -1,
+        "best_fitness": null,
+        "params": 2604883,
+        "has_optimizer_state": false
+      }
+    }
+  }
+}

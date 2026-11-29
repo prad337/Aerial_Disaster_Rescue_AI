@@ -1,0 +1,15 @@
+{
+  "project": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI",
+  "imgsz": 640,
+  "near_dup_hamming": 6,
+  "frame_window": 10,
+  "small_object_area_px2": 1024,
+  "sets": {
+    "pdd_train": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\images\\train",
+    "pdd_val": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\pdd_yolo\\images\\val",
+    "external_test": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\external_eval\\images",
+    "p70_70_percent_test": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\dataset\\70_percent\\70_percent_test\\images",
+    "p70_70_percent_train": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\dataset\\70_percent\\70_percent_train\\images",
+    "p70_70_percent_val": "C:\\Users\\PRADEEP\\Documents\\Aerial_Disaster_Rescue_AI\\dataset\\70_percent\\70_percent_val\\images"
+  }
+}

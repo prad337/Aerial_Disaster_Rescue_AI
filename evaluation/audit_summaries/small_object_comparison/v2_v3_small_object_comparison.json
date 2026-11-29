@@ -1,0 +1,100 @@
+{
+  "settings": {
+    "imgsz": 960,
+    "confidence": 0.25,
+    "nms_iou": 0.5,
+    "matching_iou": 0.5,
+    "device": 0,
+    "size_definition": {
+      "small": "<1024 px^2",
+      "medium": "1024..9216 px^2",
+      "large": ">9216 px^2",
+      "basis": "original image pixel coordinates"
+    }
+  },
+  "validation_images": 166,
+  "ground_truth_size_counts": {
+    "small": 34,
+    "medium": 146,
+    "large": 252
+  },
+  "expected_audit_counts": {
+    "small": 34,
+    "medium": 146,
+    "large": 252
+  },
+  "models": {
+    "V2_baseline": {
+      "overall": {
+        "tp": 346,
+        "fp": 102,
+        "fn": 86,
+        "gt": 432,
+        "pred": 448,
+        "precision": 0.7723214285714286,
+        "recall": 0.8009259259259259,
+        "f1": 0.7863636363636365
+      },
+      "small": {
+        "gt": 34,
+        "tp": 15,
+        "fn": 19,
+        "recall": 0.4411764705882353,
+        "false_positives_by_predicted_size": 11,
+        "predictions_by_predicted_size": 24
+      },
+      "medium": {
+        "gt": 146,
+        "tp": 108,
+        "fn": 38,
+        "recall": 0.7397260273972602,
+        "false_positives_by_predicted_size": 52,
+        "predictions_by_predicted_size": 159
+      },
+      "large": {
+        "gt": 252,
+        "tp": 223,
+        "fn": 29,
+        "recall": 0.8849206349206349,
+        "false_positives_by_predicted_size": 39,
+        "predictions_by_predicted_size": 265
+      }
+    },
+    "V3_finetuned": {
+      "overall": {
+        "tp": 345,
+        "fp": 80,
+        "fn": 87,
+        "gt": 432,
+        "pred": 425,
+        "precision": 0.8117647058823529,
+        "recall": 0.7986111111111112,
+        "f1": 0.8051341890315052
+      },
+      "small": {
+        "gt": 34,
+        "tp": 14,
+        "fn": 20,
+        "recall": 0.4117647058823529,
+        "false_positives_by_predicted_size": 8,
+        "predictions_by_predicted_size": 20
+      },
+      "medium": {
+        "gt": 146,
+        "tp": 107,
+        "fn": 39,
+        "recall": 0.7328767123287672,
+        "false_positives_by_predicted_size": 41,
+        "predictions_by_predicted_size": 149
+      },
+      "large": {
+        "gt": 252,
+        "tp": 224,
+        "fn": 28,
+        "recall": 0.8888888888888888,
+        "false_positives_by_predicted_size": 31,
+        "predictions_by_predicted_size": 256
+      }
+    }
+  }
+}

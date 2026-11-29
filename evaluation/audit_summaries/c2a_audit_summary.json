@@ -1,0 +1,47 @@
+{
+  "created": "2026-11-23T01:48:05",
+  "dataset": "C:\\Users\\PRADEEP\\Documents\\dataset\\C2A_Dataset\\new_dataset3",
+  "read_only": true,
+  "splits": {
+    "train": {
+      "images": 6129,
+      "label_files": 6129,
+      "medium_boxes": 66513,
+      "boxes": 215821,
+      "tiny_boxes": 52243,
+      "small_boxes": 58831,
+      "large_boxes": 38234,
+      "extreme_aspect_boxes": 471
+    },
+    "val": {
+      "images": 2043,
+      "label_files": 2043,
+      "medium_boxes": 22588,
+      "boxes": 72123,
+      "tiny_boxes": 17861,
+      "small_boxes": 19823,
+      "large_boxes": 11851,
+      "extreme_aspect_boxes": 156
+    },
+    "test": {
+      "images": 2043,
+      "label_files": 2043,
+      "small_boxes": 19678,
+      "boxes": 72523,
+      "medium_boxes": 22762,
+      "large_boxes": 12677,
+      "tiny_boxes": 17406,
+      "extreme_aspect_boxes": 165
+    }
+  },
+  "overall": {
+    "images": 10215,
+    "label_files": 10215,
+    "medium_boxes": 111863,
+    "boxes": 360467,
+    "tiny_boxes": 87510,
+    "small_boxes": 98332,
+    "large_boxes": 62762,
+    "extreme_aspect_boxes": 792
+  }
+}

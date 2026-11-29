@@ -1,0 +1,97 @@
+========================================================================
+PHASE 2 ANALYSIS (read-only)
+========================================================================
+Project: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI
+Output : C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\phase2_20261116_130023
+pdd.yaml train: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\pdd_yolo\images\train
+pdd.yaml val: C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\pdd_yolo\images\val
+
+Loading 879 images and labels ...
+  train {'images': 703, 'boxes': 2119, 'small': 120, 'medium': 809, 'large': 1190, 'small_pct': 5.7}
+  val   {'images': 176, 'boxes': 459, 'small': 36, 'medium': 154, 'large': 269, 'small_pct': 7.8}
+  image dimensions: {'640x640': 33, '1200x800': 26, '612x612': 25, '1080x1080': 19, '1200x675': 19, '1080x720': 18}
+  byte-identical to official TEST images: 0 (must be 0)
+
+========================================================================
+A. SMALL-OBJECT IMAGE ANALYSIS
+========================================================================
+  small boxes: 156 (120 train / 36 val) in 76 of 879 images
+  concentration: top 10 images hold 54 small boxes (35%); median small boxes per small-containing image 1.0; max 8
+  distinct filename sequences (prefix) holding small boxes: 5; top: [('05_01', 76), ('_', 47), ('03', 21), ('05_02', 9), ('0.', 3)]
+  small-containing images where EVERY person is small: 8; mixed-size images: 68
+  images larger than 960 px on the long side: 407/879
+  imgsz 640: all persons median side 88.6px, 0.4% < 16px; original-small persons median 26.1px, 0% < 8px
+  imgsz 960: all persons median side 132.9px, 0.1% < 16px; original-small persons median 39.2px, 0% < 8px
+  imgsz 1280: all persons median side 177.2px, 0.0% < 16px; original-small persons median 52.2px, 0% < 8px
+
+========================================================================
+B. ANNOTATION-QUALITY CONCERNS (heuristic flags, not proof)
+========================================================================
+  aspect (h/w) of medium+large boxes: p01 0.61, median 2.18, p99 4.92; small boxes median 2.32
+  small boxes contrast score (|inside-ring|/ring std): p10 0.07, median 0.44
+  heuristic flags on small boxes: {'low_contrast_bottom10pct': 16, 'nested_in_larger_box': 4, 'aspect_outside_medium_large_p01-p99': 4, 'touches_border': 8}; small boxes with >=1 flag: 31/156
+  empty-label images: ['05_01_0053.png']
+  running best.pt on 879 images at imgsz=1280, conf>=0.25 (inference only) ...
+  [model agreement skipped: OutOfMemoryError: CUDA out of memory. Tried to allocate 16.10 GiB. GPU 0 has a total capacity of 6.00 GiB of which 882.81 MiB is free. Of the allocated memory 4.03 GiB is allocated by PyTorch, and 21.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)]
+  contact sheets written to C:\Users\PRADEEP\Documents\Aerial_Disaster_Rescue_AI\audit_outputs\phase2_20261116_130023\contact_sheets (green = labels, red = model predictions). Please look at them.
+
+========================================================================
+C. TRAIN/VAL OVERLAP CANDIDATES AND GEOMETRIC VERIFICATION
+========================================================================
+  dHash<=6 train-val pairs: 10   (Phase 1 reported 10)
+  frame-neighbour train-val pairs (window 10): 147; unique val images: 51   (Phase 1 reported 147 / 51)
+  sensitivity to the frame window (unique val images that have a train neighbour, filename only):
+     window   2: 24 / 176 val images (14%)
+     window   5: 37 / 176 val images (21%)
+     window  10: 51 / 176 val images (29%)
+     window  25: 53 / 176 val images (30%)
+     window  50: 54 / 176 val images (31%)
+     window 100: 55 / 176 val images (31%)
+  filename sequences (prefix groups): 7; present in BOTH train and val: 6; top: [('_', 526), ('05_01', 259), ('03', 19), ('02', 18), ('04_01', 5)]
+  candidate pairs 590; verifying 590 geometrically (budget 3000); unverified: 0
+  cross-split candidates: 163; geometrically VERIFIED same-scene: 12
+  unique val images with a verified train partner: 10/176; unique train images involved: 12
+     dHash<=6: 10 pairs, 10 tested, 9 verified (90%)
+     frame-neighbour: 147 pairs, 147 tested, 0 verified (0%)
+  Interpretation: filename/hash candidates that fail geometry stay UNCONFIRMED; verified pairs show the same ground area in both splits.
+
+========================================================================
+D. SEQUENCE-AWARE SPLIT, CROP PLAN AND SMALL-PERSON EXPOSURE
+========================================================================
+
+  Graph S_conservative(verified+dHash<=6+frame-neighbours): 584 groups, largest 47, singletons 513, mixed train/val groups 37
+    OPTION A (val = pure-val groups, never seen by best.pt): val {'images': 117, 'boxes': 285, 'small': 7, 'medium': 93, 'large': 185, 'small_pct': 2.5}
+                                                  train {'images': 762, 'boxes': 2293, 'small': 149, 'medium': 870, 'large': 1274, 'small_pct': 6.5}
+
+  Graph V_verified_only: 840 groups, largest 3, singletons 807, mixed train/val groups 10
+    OPTION A (val = pure-val groups, never seen by best.pt): val {'images': 166, 'boxes': 432, 'small': 34, 'medium': 146, 'large': 252, 'small_pct': 7.9}
+                                                  train {'images': 713, 'boxes': 2146, 'small': 122, 'medium': 817, 'large': 1207, 'small_pct': 5.7}
+
+  OPTION B (train unchanged = old train; val = old val minus images linked to ANY train image by graph S):
+    val {'images': 117, 'boxes': 285, 'small': 7, 'medium': 93, 'large': 185, 'small_pct': 2.5}   train {'images': 703, 'boxes': 2119, 'small': 120, 'medium': 809, 'large': 1190, 'small_pct': 5.7}   (val images dropped: 59)
+  Option A moves 59 old-val images (unseen by best.pt) into train, adding 174 boxes (29 small).
+  Small-box budget: only 156 small boxes exist in total; any val subset removes them from training.
+
+  CROP PLAN: 960px native-resolution windows (no resizing) around small people, from Option A train images only
+    windows: 13 from 13 images; boxes inside: {'large': 28, 'medium': 60, 'small': 20} (small share 19%)
+    partially visible boxes (<50% inside) that would be dropped from windows: 5  (they become unlabelled people at the window edge; keep this count in mind)
+
+  OVERSAMPLING ARITHMETIC (repeat images that have >=1 clean small box; Option A train):
+    x2: images 762 -> 827 (+9%); small boxes 149 -> 279; 65 distinct images carry all extra small people (diversity does not increase)
+    x3: images 762 -> 892 (+17%); small boxes 149 -> 409; 65 distinct images carry all extra small people (diversity does not increase)
+
+========================================================================
+E. INSTALLED ULTRALYTICS ARGUMENT CHECK
+========================================================================
+  installed ultralytics 8.4.175
+  planned argument names unsupported by this install: none
+  defaults of interest: optimizer=auto, lr0=0.01, lrf=0.01, nbs=64, warmup_bias_lr=0.1, warmup_epochs=3.0, close_mosaic=10, mosaic=1.0, mixup=0.0, scale=0.5, batch=16, workers=8
+
+========================================================================
+F. VRAM PROBE (forward+backward, no weight update, nothing saved)
+========================================================================
+  GPU: NVIDIA GeForce RTX 4050 Laptop GPU; total 6140 MiB, free now 680 MiB (Windows/other apps reserve part of the 6 GB)
+  imgsz 640 batch 4: peak allocated 568 MiB (activations+grads; loss assigner and CUDA context add a few hundred MiB)
+  imgsz 960 batch 4: peak allocated 1193 MiB (activations+grads; loss assigner and CUDA context add a few hundred MiB)
+  imgsz 1280 batch 4: peak allocated 2085 MiB (activations+grads; loss assigner and CUDA context add a few hundred MiB)
+  imgsz 1280 batch 2: peak allocated 1101 MiB (activations+grads; loss assigner and CUDA context add a few hundred MiB)
